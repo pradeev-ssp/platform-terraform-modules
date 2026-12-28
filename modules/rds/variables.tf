@@ -7,3 +7,5 @@ variable "db_name"            { type = string; default = "taskdb" }
 variable "db_username"        { type = string; default = "postgres" }
 variable "db_password"        { type = string; sensitive = true }
 variable "instance_class"     { type = string; default = "db.t3.micro" }
+
+//Test
